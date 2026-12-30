@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071b35" />
+  <meta name="description" content="Mr. Clean Pressing : ramassage, entretien du linge et livraison à Douala. Commandez sur WhatsApp." />
+  <title>Mr. Clean Pressing | Le propre vient à vous</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{fontFamily:{sans:['DM Sans','sans-serif'],display:['Manrope','sans-serif']},colors:{ink:'#071b35',blue:'#0878dc',aqua:'#49d5e9',mist:'#f3f8fc'}}}};</script>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="font-sans text-ink antialiased">
+  <div class="site-noise" aria-hidden="true"></div><div class="bubble-layer" id="bubbleLayer" aria-hidden="true"></div>
+  <header class="header-shell" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Mr Clean Pressing, accueil"><span class="brand-icon"><i data-lucide="waves"></i></span><span><b>MR. CLEAN</b><small>PRESSING & BUSINESS</small></span></a>
+      <nav class="desktop-nav" aria-label="Navigation principale"><a href="#services">Services</a><a href="#process">Comment ça marche</a><a href="#zones">Zones</a><a href="#contact" class="nav-order">Commander <i data-lucide="arrow-up-right"></i></a></nav>
+      <button class="menu-button" id="menuButton" aria-label="Ouvrir le menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav"><a href="#services">Nos services</a><a href="#process">Comment ça marche</a><a href="#zones">Zones desservies</a><a href="#contact">Contact & commande</a></nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> PRESSING • COLLECTE • LIVRAISON À DOUALA</div>
+          <h1 class="font-display">Vos vêtements,<br /><span>ramassés & livrés</span><br />rapidement à Douala !</h1>
+          <p class="hero-description">Fatigué de courir derrière le linge ? Profitez de votre journée pendant que nous prenons soin de vos vêtements, de la collecte jusqu'au retour chez vous.</p>
+          <div class="hero-buttons"><a class="button-primary" href="https://wa.me/237699682093?text=Bonjour%20Mr.%20Clean%20Pressing%2C%20je%20souhaite%20organiser%20un%20ramassage." target="_blank" rel="noopener"><i data-lucide="message-circle"></i> Commander sur WhatsApp <i data-lucide="arrow-up-right"></i></a><a class="button-link" href="#process"><span><i data-lucide="play"></i></span> Découvrir le service</a></div>
+          <div class="hero-assurance"><div class="assurance-icon"><i data-lucide="shield-check"></i></div><div><b>Votre linge entre de bonnes mains.</b><small>Un service attentionné, simple et pratique.</small></div></div>
+        </div>
+        <div class="hero-art reveal delay-2">
+          <div class="hero-photo"><img src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1500&q=88" alt="Linge blanc propre et fraîchement lavé dans un pressing" fetchpriority="high" /></div>
+          <div class="photo-gradient"></div>
+          <div class="floating-label pickup-label"><span><i data-lucide="truck"></i></span><div><b>On vient chez vous</b><small>Ramassage à domicile</small></div><i class="label-check" data-lucide="check-circle-2"></i></div>
+          <div class="floating-label fresh-label"><span><i data-lucide="shirt"></i></span><div><b>Net. Frais. Soigné.</b><small>Le plaisir du linge propre</small></div></div>
+          <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div><div class="hero-orb orb-three"></div>
+          <div class="hero-stamp"><i data-lucide="sparkles"></i><b>MR. CLEAN</b><small>DOUALA • CAMEROUN</small></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span></span> LE CONFORT DU PROPRE, SANS VOUS DÉPLACER <span></span></div>
+    </section>
+
+    <section class="benefit-band"><div class="benefit-track"><span><i data-lucide="shirt"></i> SOIN DU LINGE</span><b></b><span><i data-lucide="clock-3"></i> GAIN DE TEMPS</span><b></b><span><i data-lucide="map-pin"></i> SERVICE À DOUALA</span><b></b><span><i data-lucide="truck"></i> RAMASSAGE & LIVRAISON</span></div></section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading reveal"><div><div class="section-kicker">CE QUE NOUS FAISONS</div><h2 class="font-display">Le pressing qui<br /><em>vous simplifie la vie.</em></h2></div><p>Un accompagnement pratique et attentionné, de la collecte de vos vêtements jusqu'à leur retour chez vous.</p></div>
+      <div class="service-grid">
+        <article class="service-card reveal"><div class="service-image"><img src="https://images.unsplash.com/photo-1545173168-9f1947e03a8b?auto=format&fit=crop&w=1000&q=85" alt="Linge propre soigneusement plié" loading="lazy" /><span>01 / COLLECTE</span></div><div class="service-body"><div class="service-icon"><i data-lucide="truck"></i></div><h3>Ramassage & livraison rapide</h3><p>Vous commandez sur WhatsApp. Nous convenons ensemble du ramassage et de la livraison à Douala.</p><a href="https://wa.me/237699682093?text=Bonjour%2C%20je%20souhaite%20organiser%20un%20ramassage." target="_blank" rel="noopener">Organiser un ramassage <i data-lucide="arrow-up-right"></i></a></div></article>
+        <article class="service-card reveal delay-1"><div class="service-image"><img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=1000&q=85" alt="Machine à laver professionnelle en activité" loading="lazy" /><span>02 / ENTRETIEN</span></div><div class="service-body"><div class="service-icon"><i data-lucide="washing-machine"></i></div><h3>Soin & sécurité de votre linge</h3><p>Vos vêtements méritent une attention particulière à chaque étape de leur entretien.</p><a href="https://wa.me/237699682093?text=Bonjour%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20services." target="_blank" rel="noopener">Parler à notre équipe <i data-lucide="arrow-up-right"></i></a></div></article>
+        <article class="service-card reveal delay-2"><div class="service-image"><img src="https://images.unsplash.com/photo-1521656693074-0ef32e80a5d5?auto=format&fit=crop&w=1000&q=85" alt="Vêtements propres préparés sur cintres" loading="lazy" /><span>03 / SUIVI</span></div><div class="service-body"><div class="service-icon"><i data-lucide="clipboard-check"></i></div><h3>Suivi de votre commande</h3><p>Gardez le contact avec notre équipe sur WhatsApp pour suivre votre demande et votre livraison.</p><a href="https://wa.me/237699682093?text=Bonjour%2C%20je%20souhaite%20suivre%20ma%20commande." target="_blank" rel="noopener">Suivre ma commande <i data-lucide="arrow-up-right"></i></a></div></article>
+      </div>
+    </section>
+
+    <section class="process-section" id="process"><div class="process-grid section">
+      <div class="process-copy reveal"><div class="section-kicker light-kicker">SIMPLE COMME BONJOUR</div><h2 class="font-display">4 étapes.<br /><em>Zéro stress.</em></h2><p>Votre pressing devient aussi simple qu'un message WhatsApp. Nous nous occupons du reste.</p><a class="button-primary" href="https://wa.me/237699682093?text=Bonjour%20Mr.%20Clean%20Pressing%2C%20je%20veux%20passer%20une%20commande." target="_blank" rel="noopener">Je passe ma commande <i data-lucide="arrow-up-right"></i></a><div class="process-bubble bubble-process-a"></div><div class="process-bubble bubble-process-b"></div></div>
+      <div class="steps-list">
+        <article class="step-row reveal"><span class="step-count">01</span><div class="step-symbol"><i data-lucide="message-circle"></i></div><div><h3>Vous commandez</h3><p>Écrivez-nous sur WhatsApp et indiquez votre quartier.</p></div><i class="step-arrow" data-lucide="arrow-down-right"></i></article>
+        <article class="step-row reveal delay-1"><span class="step-count">02</span><div class="step-symbol"><i data-lucide="truck"></i></div><div><h3>On ramasse</h3><p>Nous convenons avec vous du ramassage de vos vêtements.</p></div><i class="step-arrow" data-lucide="arrow-down-right"></i></article>
+        <article class="step-row reveal delay-2"><span class="step-count">03</span><div class="step-symbol"><i data-lucide="washing-machine"></i></div><div><h3>On prend soin du linge</h3><p>Votre linge est pris en charge avec attention.</p></div><i class="step-arrow" data-lucide="arrow-down-right"></i></article>
+        <article class="step-row reveal delay-3"><span class="step-count">04</span><div class="step-symbol"><i data-lucide="package-check"></i></div><div><h3>On vous livre</h3><p>Nous organisons avec vous le retour de votre linge propre.</p></div><i class="step-arrow final-arrow" data-lucide="check"></i></article>
+      </div>
+    </div></section>
+
+    <section class="section zones-section" id="zones"><div class="zones-panel reveal"><div class="zones-copy"><div class="section-kicker">À VOTRE SERVICE À DOUALA</div><h2 class="font-display">Votre quartier.<br /><em>Notre prochain arrêt.</em></h2><p>Notre service de ramassage et de livraison couvre plusieurs quartiers de Douala. Contactez-nous pour organiser votre passage.</p><a class="button-dark" href="https://wa.me/237699682093?text=Bonjour%2C%20je%20souhaite%20v%C3%A9rifier%20la%20disponibilit%C3%A9%20du%20ramassage%20dans%20mon%20quartier." target="_blank" rel="noopener">Vérifier mon quartier <i data-lucide="arrow-up-right"></i></a></div><div class="zone-list"><div class="zone-list-head"><b>SECTEURS DESSERVIS</b><span><i></i> DOUALA, CM</span></div><div class="zone-item"><i data-lucide="map-pin"></i><b>Deido</b><i data-lucide="arrow-up-right"></i></div><div class="zone-item"><i data-lucide="map-pin"></i><b>Yassa</b><i data-lucide="arrow-up-right"></i></div><div class="zone-item"><i data-lucide="map-pin"></i><b>Bonamoussadi</b><i data-lucide="arrow-up-right"></i></div><div class="zone-item"><i data-lucide="map-pin"></i><b>Akwa</b><i data-lucide="arrow-up-right"></i></div><p class="zone-note">Votre quartier n'est pas dans la liste ? Écrivez-nous pour vérifier.</p></div><div class="zone-decoration"></div></div></section>
+
+    <section class="section contact-section" id="contact"><div class="contact-panel reveal"><div class="contact-glow"></div><div class="contact-copy"><div class="section-kicker light-kicker">LE PROPRE VIENT À VOUS</div><h2 class="font-display">Et si vous laissiez<br />le linge <em>entre nos mains ?</em></h2><p>Un message suffit pour organiser votre prochain ramassage à Douala.</p><div class="contact-actions"><a class="button-white" href="https://wa.me/237699682093?text=Bonjour%20Mr.%20Clean%20Pressing%2C%20je%20souhaite%20un%20ramassage%20de%20linge." target="_blank" rel="noopener"><i data-lucide="message-circle"></i> Écrivez-nous sur WhatsApp <i data-lucide="arrow-up-right"></i></a><a class="phone-link" href="tel:+237699682093"><i data-lucide="phone"></i> +237 6 99 68 20 93</a></div></div><div class="contact-soap" aria-hidden="true"><div class="soap-bar"><span>MC</span><i data-lucide="sparkles"></i></div><div class="soap-bubble soap-b1"></div><div class="soap-bubble soap-b2"></div><div class="soap-bubble soap-b3"></div><div class="soap-bubble soap-b4"></div></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><a href="#top" class="brand footer-brand"><span class="brand-icon"><i data-lucide="waves"></i></span><span><b>MR. CLEAN</b><small>PRESSING & BUSINESS</small></span></a><p>Un linge propre, une vie plus belle.</p><a href="https://wa.me/237699682093" target="_blank" rel="noopener">WhatsApp : +237 6 99 68 20 93 <i data-lucide="arrow-up-right"></i></a></div><div class="footer-bottom"><span>© <span id="year"></span> Mr. Clean Pressing. Tous droits réservés.</span><span>Douala, Cameroun</span><a href="#top">Retour en haut <i data-lucide="arrow-up"></i></a></div></footer>
+  <a class="floating-contact" href="https://wa.me/237699682093?text=Bonjour%20Mr.%20Clean%20Pressing%2C%20je%20souhaite%20des%20informations." target="_blank" rel="noopener" aria-label="Contacter Mr Clean sur WhatsApp"><i data-lucide="message-circle"></i><span>WhatsApp</span></a>
+  <script src="script.js"></script>
+</body>
+</html>
